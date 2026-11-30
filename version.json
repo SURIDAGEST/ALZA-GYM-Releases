@@ -1,21 +1,22 @@
 {
   "app": "ALZA gym",
   "platform": "android",
-  "version": "1.13.51",
-  "versionCode": 990,
+  "version": "1.13.52",
+  "versionCode": 1000,
   "minimumAndroid": 9,
-  "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.51-r99/ALZA-gym-Android-v1.13.51.apk",
-  "sha256": "AD4F5EDD2128C70186113550D28771BD439F8C9BEEA8043220D06ECC7776FF97",
-  "publishedAt": "2026-11-26",
+  "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.52-r100/ALZA-gym-Android-v1.13.52.apk",
+  "sha256": "B22EF338702E0477EA067686C6F9A889787E9EBF614C3907F20C0B3ABD06AECE",
+  "publishedAt": "2026-11-30",
   "notes": [
-    "Textos de acceso, perfil y seguridad unificados con la identidad de ALZA.",
-    "Nueva versión coordinada para Android y Wear OS."
+    "Compara las dos últimas sesiones de cada ejercicio aunque falten equipo o agarre.",
+    "Consulta el historial de series y accede a los chats desde la cabecera.",
+    "Versión coordinada para Android y Wear OS."
   ],
   "wearOs": {
-    "version": "1.13.51",
-    "versionCode": 991,
+    "version": "1.13.52",
+    "versionCode": 1001,
     "minimumWearOs": 3,
-    "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.51-r99/ALZA-gym-WearOS-v1.13.51.apk",
-    "sha256": "F43308972044DDA2BB048B71F37EB8BF77A499CA5E321F3F607F43BE5D797053"
+    "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.52-r100/ALZA-gym-WearOS-v1.13.52.apk",
+    "sha256": "3892419C4C6400026A0F5D960050EF708A444E69CB19EE8581ADB75F08AEA7FA"
   }
 }
