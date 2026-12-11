@@ -1,22 +1,22 @@
 {
   "app": "ALZA gym",
   "platform": "android",
-  "version": "1.13.54",
-  "versionCode": 1020,
+  "version": "1.13.55",
+  "versionCode": 1030,
   "minimumAndroid": 9,
-  "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.54-r102/ALZA-gym-Android-v1.13.54.apk",
-  "sha256": "5E76D8EC1BA4255D17BA92F9F6ECF42E2738F65C700BE27EA6C3E93C2083B939",
-  "publishedAt": "2026-12-07",
+  "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.55-r103/ALZA-gym-Android-v1.13.55.apk",
+  "sha256": "6BA0CFFB9A8488DA9E6BFF011BA3629783E1CDA845640C92DF39CC6D8196E7C8",
+  "publishedAt": "2026-12-11",
   "notes": [
-    "Corrige el bloqueo que dejaba incompleta la sesión de cuádriceps.",
-    "Completa las series útiles respetando el tiempo, el equipo y los límites de volumen.",
+    "Mejora la rotación de ejercicios en sesiones con opciones limitadas.",
+    "Respeta los ejercicios no disponibles y alterna las variantes compatibles.",
     "Instala sobre la versión anterior para conservar los datos locales."
   ],
   "wearOs": {
-    "version": "1.13.54",
-    "versionCode": 1021,
+    "version": "1.13.55",
+    "versionCode": 1031,
     "minimumWearOs": 3,
-    "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.54-r102/ALZA-gym-WearOS-v1.13.54.apk",
-    "sha256": "5012F2651CF9DEAAF547292C4051EFAFFEB6CB99237F5AEF9C15F983094E848C"
+    "downloadUrl": "https://github.com/SURIDAGEST/ALZA-GYM-Releases/releases/download/v1.13.55-r103/ALZA-gym-WearOS-v1.13.55.apk",
+    "sha256": "33FC1057F80959342542DAE44C422CB92E1B4B7ED8D34968915B34D054EA5294"
   }
 }
